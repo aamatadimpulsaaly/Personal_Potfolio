@@ -1,0 +1,205 @@
+/* Smooth Theme Transition */
+html,
+body,
+.navbar,
+.section,
+.hero,
+.footer,
+.project-card,
+.skill-card,
+.exp-card,
+.cert-card,
+.hack-card,
+.service-card,
+.contact-info-card,
+.contact-form-card,
+.details-card,
+.admin-auth-card,
+.admin-stat-card,
+.admin-item-card,
+.admin-modal,
+.form-control {
+  transition: background-color 260ms var(--ease), color 260ms var(--ease),
+    border-color 260ms var(--ease), box-shadow 260ms var(--ease);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dark-strong);
+  color: var(--accent-secondary);
+  transition: transform var(--transition-fast), border-color var(--transition-fast),
+    background-color var(--transition-fast), color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+  transform: rotate(12deg);
+}
+
+/* ================= LIGHT THEME ================= */
+[data-theme='light'] {
+  --bg-primary: #faf9f7;
+  --bg-secondary: #f0eee9;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fffaf5;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --border-dark: rgba(11, 11, 11, 0.1);
+  --border-dark-strong: rgba(11, 11, 11, 0.18);
+
+  --bg-light: #efece6;
+  --bg-light-card: #ffffff;
+  --text-on-light: #101010;
+  --text-on-light-secondary: #4a4a4a;
+  --border-light: rgba(11, 11, 11, 0.1);
+
+  --text-primary: #101010;
+  --text-secondary: #444444;
+  --text-muted: #666666;
+  --shadow-dark: 0 18px 40px rgba(11, 11, 11, 0.08);
+}
+
+[data-theme='light'] .navbar--scrolled {
+  background: rgba(250, 249, 247, 0.88);
+  border-bottom-color: var(--border-dark);
+}
+
+[data-theme='light'] .navbar__brand-mark {
+  background: #ffffff;
+  color: #101010;
+}
+
+[data-theme='light'] .navbar__link--active {
+  background: rgba(255, 122, 24, 0.1);
+}
+
+[data-theme='light'] .mobile-menu {
+  background: rgba(250, 249, 247, 0.98);
+}
+
+[data-theme='light'] .hero {
+  background:
+    radial-gradient(circle at 82% 24%, rgba(255, 122, 24, 0.18) 0%, rgba(255, 122, 24, 0.04) 30%, transparent 58%),
+    radial-gradient(circle at 12% 88%, rgba(255, 160, 77, 0.12) 0%, transparent 45%),
+    var(--bg-primary);
+}
+
+[data-theme='light'] .hero__badge {
+  color: #c75300;
+  background: rgba(255, 122, 24, 0.12);
+}
+
+[data-theme='light'] .hero__typing {
+  color: #d95d00;
+}
+
+[data-theme='light'] .hero__float-chip {
+  background: rgba(255, 255, 255, 0.92);
+  color: #101010;
+}
+
+[data-theme='light'] .btn--secondary {
+  background: #ffffff;
+  color: #101010;
+}
+
+[data-theme='light'] .btn--secondary:hover:not(:disabled) {
+  color: #c75300;
+  background: rgba(255, 122, 24, 0.08);
+}
+
+[data-theme='light'] .btn--ghost:hover:not(:disabled) {
+  color: #c75300;
+  background: rgba(255, 122, 24, 0.08);
+}
+
+[data-theme='light'] .tag {
+  background: rgba(11, 11, 11, 0.05);
+  color: #2f2f2f;
+}
+
+[data-theme='light'] .tag--accent {
+  background: rgba(255, 122, 24, 0.14);
+  color: #b84a00;
+}
+
+[data-theme='light'] .project-card,
+[data-theme='light'] .contact-form-card,
+[data-theme='light'] .admin-auth-card {
+  background: #ffffff;
+  box-shadow: 0 16px 38px rgba(11, 11, 11, 0.07);
+}
+
+[data-theme='light'] .project-card:hover {
+  box-shadow: 0 22px 48px rgba(11, 11, 11, 0.12);
+}
+
+[data-theme='light'] .project-card__status {
+  background: rgba(255, 255, 255, 0.92);
+  color: #c75300;
+}
+
+[data-theme='light'] .tabs {
+  background: #ffffff;
+}
+
+[data-theme='light'] .contact {
+  background:
+    radial-gradient(circle at 12% 30%, rgba(255, 122, 24, 0.1) 0%, transparent 45%),
+    var(--bg-primary);
+}
+
+[data-theme='light'] .form-control,
+[data-theme='light'] .status-select {
+  background: #f8f7f4;
+  color: #101010;
+}
+
+[data-theme='light'] .form-control::placeholder {
+  color: #888888;
+}
+
+[data-theme='light'] .form-alert--success {
+  color: #166534;
+}
+
+[data-theme='light'] .form-alert--error {
+  color: #991b1b;
+}
+
+[data-theme='light'] .toast {
+  background: rgba(255, 255, 255, 0.98);
+  color: #101010;
+}
+
+[data-theme='light'] .footer {
+  background: #eae7e1;
+}
+
+[data-theme='light'] .details-page,
+[data-theme='light'] .admin-auth-page {
+  background:
+    radial-gradient(circle at 80% 10%, rgba(255, 122, 24, 0.12) 0%, transparent 45%),
+    var(--bg-primary);
+}
+
+[data-theme='light'] .admin-modal-backdrop {
+  background: rgba(15, 15, 15, 0.45);
+}
+
+[data-theme='light'] ::-webkit-scrollbar-track {
+  background: #f0eee9;
+}
+
+[data-theme='light'] ::-webkit-scrollbar-thumb {
+  background: #c9c5bc;
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="UnityFeast project preview graphic">
+  <defs>
+    <linearGradient id="ufBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191919"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <radialGradient id="ufGlow" cx="80%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FF7A18" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ufAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF7A18"/>
+      <stop offset="100%" stop-color="#FFA04D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#ufBg)"/>
+  <rect width="800" height="450" fill="url(#ufGlow)"/>
+
+  <!-- Subtle dots grid -->
+  <g fill="#FFFFFF" fill-opacity="0.06">
+    <circle cx="48" cy="48" r="2"/><circle cx="96" cy="48" r="2"/><circle cx="144" cy="48" r="2"/>
+    <circle cx="48" cy="96" r="2"/><circle cx="96" cy="96" r="2"/><circle cx="144" cy="96" r="2"/>
+  </g>
+
+  <!-- Abstract UI App Shell -->
+  <rect x="70" y="54" width="660" height="342" rx="18" fill="#141414" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <!-- Top window bar -->
+  <rect x="70" y="54" width="660" height="46" rx="18" fill="#1B1B1B"/>
+  <rect x="70" y="82" width="660" height="18" fill="#1B1B1B"/>
+  <line x1="70" y1="100" x2="730" y2="100" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="100" cy="77" r="5" fill="#FF7A18"/>
+  <circle cx="118" cy="77" r="5" fill="#FFA04D" fill-opacity="0.5"/>
+  <circle cx="136" cy="77" r="5" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="290" y="69" width="220" height="16" rx="8" fill="#0E0E0E" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="400" y="81" text-anchor="middle" fill="#BDBDBD" font-family="Inter, Arial, sans-serif" font-size="10">unityfeast · community platform</text>
+
+  <!-- Hero panel inside mockup -->
+  <rect x="102" y="124" width="380" height="132" rx="14" fill="#1E1E1E" stroke="#FF7A18" stroke-opacity="0.28"/>
+  <rect x="126" y="148" width="96" height="22" rx="11" fill="#FF7A18" fill-opacity="0.16"/>
+  <text x="174" y="163" text-anchor="middle" fill="#FFA04D" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600">FOOD SUPPORT</text>
+  <text x="126" y="198" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700">UnityFeast</text>
+  <rect x="126" y="212" width="250" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="126" y="228" width="180" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+
+  <!-- Right side visual card -->
+  <rect x="504" y="124" width="194" height="244" rx="14" fill="#1E1E1E" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <!-- Stylized bowl & heart emblem -->
+  <circle cx="601" cy="204" r="46" fill="#FF7A18" fill-opacity="0.14" stroke="#FF7A18" stroke-opacity="0.4"/>
+  <path d="M573 206 C573 226 586 238 601 238 C616 238 629 226 629 206 Z" fill="url(#ufAccent)"/>
+  <path d="M585 196 C585 186 593 184 601 192 C609 184 617 186 617 196 C617 201 609 207 601 212 C593 207 585 201 585 196 Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="530" y="274" width="142" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="546" y="294" width="110" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="536" y="320" width="130" height="28" rx="14" fill="url(#ufAccent)"/>
+  <text x="601" y="338" text-anchor="middle" fill="#0B0B0B" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">Share Meals</text>
+
+  <!-- Bottom feature tiles -->
+  <rect x="102" y="274" width="180" height="94" rx="14" fill="#1E1E1E" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="132" cy="304" r="12" fill="#FF7A18" fill-opacity="0.2"/>
+  <circle cx="132" cy="304" r="5" fill="#FF7A18"/>
+  <rect x="120" y="328" width="120" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="120" y="344" width="84" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.1"/>
+
+  <rect x="302" y="274" width="180" height="94" rx="14" fill="#1E1E1E" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="332" cy="304" r="12" fill="#FFA04D" fill-opacity="0.2"/>
+  <circle cx="332" cy="304" r="5" fill="#FFA04D"/>
+  <rect x="320" y="328" width="112" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="320" y="344" width="96" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.1"/>
+</svg>
