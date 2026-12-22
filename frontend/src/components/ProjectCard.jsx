@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, ExternalLink, Github } from 'lucide-react';
+import { assetUrl } from '../utils/assetUrl';
 
 const ProjectCard = ({ project, index = 0 }) => {
-  const imageSrc = project.imageUrl || '/images/unityfeast-preview.svg';
+  const imageSrc = assetUrl(project.imageUrl || '/images/unityfeast-preview.svg');
 
   return (
     <motion.article

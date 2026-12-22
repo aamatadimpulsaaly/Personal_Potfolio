@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Download, Menu, Moon, Sun, X } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
 import { usePortfolioData } from '../hooks/usePortfolioData';
+import { assetUrl } from '../utils/assetUrl';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
@@ -91,7 +92,7 @@ const Navbar = () => {
           </button>
 
           <a
-            href={personalInfo.resumeUrl}
+            href={assetUrl(personalInfo.resumeUrl)}
             download="Aamata_Dimpul_Saaly_Resume.pdf"
             className="btn btn--primary btn--sm"
           >
@@ -132,7 +133,7 @@ const Navbar = () => {
               </button>
             ))}
             <a
-              href={personalInfo.resumeUrl}
+              href={assetUrl(personalInfo.resumeUrl)}
               download="Aamata_Dimpul_Saaly_Resume.pdf"
               className="btn btn--primary"
               style={{ marginTop: '0.75rem' }}

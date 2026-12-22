@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Code2, Download, Github, Linkedin, Mail, MapPin, Palette } from 'lucide-react';
 import { usePortfolioData } from '../hooks/usePortfolioData';
 import { useTypewriter } from '../hooks/useTypewriter';
+import { assetUrl } from '../utils/assetUrl';
 
 const HeroSection = () => {
   const { personalInfo } = usePortfolioData();
@@ -50,7 +51,7 @@ const HeroSection = () => {
             <button type="button" className="btn btn--secondary" onClick={() => scrollTo('contact')}>
               Contact Me
             </button>
-            <a href={personalInfo.resumeUrl} download="Aamata_Dimpul_Saaly_Resume.pdf" className="btn btn--ghost">
+            <a href={assetUrl(personalInfo.resumeUrl)} download="Aamata_Dimpul_Saaly_Resume.pdf" className="btn btn--ghost">
               <Download size={17} />
               Download Resume
             </a>
@@ -82,7 +83,7 @@ const HeroSection = () => {
           transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="hero__card-frame">
-            <img src="/images/profile-placeholder.svg" alt={`${personalInfo.name} profile placeholder`} width="480" height="560" />
+            <img src={assetUrl('/images/profile-placeholder.svg')} alt={`${personalInfo.name} profile placeholder`} width="480" height="560" />
           </div>
 
           <motion.div

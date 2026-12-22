@@ -9,6 +9,8 @@ import {
   Github,
 } from 'lucide-react';
 import { projectApi } from '../services/api';
+import { FALLBACK_PROJECTS } from '../data/resumeData';
+import { assetUrl } from '../utils/assetUrl';
 
 const ProjectDetailsPage = () => {
   const { id } = useParams();
@@ -26,7 +28,10 @@ const ProjectDetailsPage = () => {
         const response = await projectApi.getById(id);
         if (active) setProject(response.data?.data || null);
       } catch (err) {
-        if (active) {
+        const fallbackMatch = FALLBACK_PROJECTS.find((item) => item._id === id);
+        if (active && fallbackMatch) {
+          setProject(fallbackMatch);
+        } else if (active) {
           setError(
             err.response?.data?.message || 'Unable to load project details.'
           );
@@ -133,7 +138,7 @@ const ProjectDetailsPage = () => {
 
           <div className="details-media">
             <img
-              src={project.imageUrl || '/images/unityfeast-preview.svg'}
+              src={assetUrl(project.imageUrl || '/images/unityfeast-preview.svg')}
               alt={`${project.title} preview`}
             />
           </div>

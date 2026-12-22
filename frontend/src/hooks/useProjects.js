@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { projectApi } from '../services/api';
+import { FALLBACK_PROJECTS } from '../data/resumeData';
 
 export const useProjects = () => {
   const [projects, setProjects] = useState([]);
@@ -11,12 +12,11 @@ export const useProjects = () => {
     setError('');
     try {
       const response = await projectApi.getAll();
-      setProjects(Array.isArray(response.data?.data) ? response.data.data : []);
-    } catch (err) {
-      const message =
-        err.response?.data?.message ||
-        'Unable to load projects right now. Please make sure the backend server is running.';
-      setError(message);
+      const data = Array.isArray(response.data?.data) ? response.data.data : [];
+      setProjects(data);
+    } catch {
+      setProjects(FALLBACK_PROJECTS);
+      setError('');
     } finally {
       setLoading(false);
     }

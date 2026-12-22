@@ -21,11 +21,11 @@ const Footer = () => {
           </div>
 
           <div className="footer__nav">
-            <a href="/#about">About</a>
-            <a href="/#services">Services</a>
-            <a href="/#projects">Projects</a>
-            <a href="/#credentials">Experience</a>
-            <a href="/#contact">Contact</a>
+            <Link to="/#about">About</Link>
+            <Link to="/#services">Services</Link>
+            <Link to="/#projects">Projects</Link>
+            <Link to="/#credentials">Experience</Link>
+            <Link to="/#contact">Contact</Link>
           </div>
 
           <div className="footer__socials">

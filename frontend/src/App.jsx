@@ -21,7 +21,7 @@ function App() {
         <PortfolioDataProvider>
           <AuthProvider>
             <ToastProvider>
-              <BrowserRouter>
+              <BrowserRouter basename={import.meta.env.BASE_URL}>
                 <ScrollToTop />
                 <Navbar />
                 <Routes>

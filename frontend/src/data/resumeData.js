@@ -215,3 +215,51 @@ export const HACKATHONS = [
   'Bharatiya Antariksh Hackathon',
   'VJ Hackathon',
 ];
+
+export const FALLBACK_PROJECTS = [
+  {
+    _id: 'unityfeast',
+    title: 'UnityFeast',
+    subtitle: 'Food Donation and Community Support Platform',
+    category: 'Community Web App',
+    description:
+      'Web application focused on food donation and community support, aimed at addressing food waste and food insecurity.',
+    detailedDescription:
+      'UnityFeast is a responsive web application designed around food donation and community support. Built with React.js and Vite, it explores clear, accessible user flows aimed at helping reduce food waste and connect surplus food with community support initiatives.',
+    highlights: [
+      'Focused on addressing food waste and food insecurity through a web-based interface',
+      'Built with modular React.js components and Vite for fast local development',
+      'Structured using semantic HTML5, CSS3, and modern JavaScript',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Vite'],
+    imageUrl: '/images/unityfeast-preview.svg',
+    githubUrl: 'https://github.com/aamatadimpulsaaly/UnityFeast',
+    liveUrl: '',
+    featured: true,
+    order: 1,
+    status: 'Academic Project',
+  },
+  {
+    _id: 'learn-easy',
+    title: 'Learn-Easy',
+    subtitle: 'Tutorial Application',
+    category: 'Educational Web App',
+    description:
+      'Tutorial-based web application designed to support digital learning.',
+    detailedDescription:
+      'Learn-Easy is a tutorial-based web application created to support structured digital learning. Developed using React.js and Vite, it focuses on clean presentation, responsive layouts, and straightforward navigation for learners exploring educational content online.',
+    highlights: [
+      'Tutorial-focused layout built to support accessible digital learning',
+      'Component-based frontend architecture powered by React.js and Vite',
+      'Responsive styling built with HTML5, CSS3, and JavaScript',
+    ],
+    techStack: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Vite'],
+    imageUrl: '/images/learn-easy-preview.svg',
+    githubUrl: 'https://github.com/aamatadimpulsaaly/learn-easy',
+    liveUrl: '',
+    featured: true,
+    order: 2,
+    status: 'Academic Project',
+  },
+];
+
